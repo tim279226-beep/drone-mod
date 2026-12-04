@@ -1,0 +1,11 @@
+{
+  "creativetab.dronemod.drone_tab": "Беспилотники и FPV (3D)",
+  "item.dronemod.fpv_drone_item": "FPV-дрон",
+  "item.dronemod.fp1_drone_item": "Беспилотник FP-1",
+  "item.dronemod.lyutyi_drone_item": "БПЛА «Лютый»",
+  "item.dronemod.shahed_drone_item": "БПЛА «Шахед»",
+  "entity.dronemod.fpv_drone": "FPV-дрон",
+  "entity.dronemod.fp1_drone": "Беспилотник FP-1",
+  "entity.dronemod.lyutyi_drone": "БПЛА «Лютый»",
+  "entity.dronemod.shahed_drone": "БПЛА «Шахед»"
+}

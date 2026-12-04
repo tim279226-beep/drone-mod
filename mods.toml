@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dronemod"
+version="1.1.0"
+displayName="FPV & UAV Drones Mod (3D)"
+description='''
+Добавляет 3D-модели FPV-дрона, FP-1, БПЛА Лютый и Шахед с видом от первого лица.
+'''
+
+[[dependencies.dronemod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dronemod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,11 @@
+{
+  "creativetab.dronemod.drone_tab": "FPV & UAV Drones (3D)",
+  "item.dronemod.fpv_drone_item": "FPV Drone",
+  "item.dronemod.fp1_drone_item": "FP-1 UAV",
+  "item.dronemod.lyutyi_drone_item": "Lyutyi UAV",
+  "item.dronemod.shahed_drone_item": "Shahed UAV",
+  "entity.dronemod.fpv_drone": "FPV Drone",
+  "entity.dronemod.fp1_drone": "FP-1 UAV",
+  "entity.dronemod.lyutyi_drone": "Lyutyi UAV",
+  "entity.dronemod.shahed_drone": "Shahed UAV"
+}
